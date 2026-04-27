@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import '../widgets/auth_button.dart';
+import '../../widgets/auth_button.dart';
 import 'login_form_screen.dart';
+import 'signup_screen.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -53,7 +54,13 @@ class LoginScreen extends StatelessWidget {
                         const SizedBox(height: 12),
                         AuthButton(
                           type: AuthButtonType.signup,
-                          onPressed: () {},
+                          onPressed: () {
+                            Navigator.of(context).push(
+                              MaterialPageRoute(
+                                builder: (_) => const SignupScreen(),
+                              ),
+                            );
+                          },
                         ),
                       ],
                     ),

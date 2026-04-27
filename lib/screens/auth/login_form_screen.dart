@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
-import '../widgets/auth_button.dart';
-import '../theme/app_colors.dart';
-import '../theme/app_strings.dart';
+import 'package:flutter/gestures.dart';
+import '../../widgets/auth_button.dart';
+import '../../theme/app_colors.dart';
+import '../../theme/app_strings.dart';
+import 'signup_screen.dart';
 
 class LoginFormScreen extends StatefulWidget {
   const LoginFormScreen({super.key});
@@ -138,16 +140,12 @@ class _LoginFormScreenState extends State<LoginFormScreen> {
                   ),
                 ),
               ),
-              const Spacer(),
-              Center(
-                child: AuthButton(type: AuthButtonType.login, onPressed: () {}),
-              ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 24),
               Center(
                 child: RichText(
-                  text: const TextSpan(
+                  text: TextSpan(
                     children: [
-                      TextSpan(
+                      const TextSpan(
                         text: AppStrings.noAccount,
                         style: TextStyle(
                           fontFamily: 'SFProText',
@@ -158,16 +156,28 @@ class _LoginFormScreenState extends State<LoginFormScreen> {
                       ),
                       TextSpan(
                         text: AppStrings.signUpCta,
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontFamily: 'SFProText',
                           fontWeight: FontWeight.w600,
                           fontSize: 12,
                           color: Colors.black,
                         ),
+                        recognizer: TapGestureRecognizer()
+                          ..onTap = () {
+                            Navigator.of(context).push(
+                              MaterialPageRoute(
+                                builder: (_) => const SignupScreen(),
+                              ),
+                            );
+                          },
                       ),
                     ],
                   ),
                 ),
+              ),
+              const Spacer(),
+              Center(
+                child: AuthButton(type: AuthButtonType.login, onPressed: () {}),
               ),
               const SizedBox(height: 40),
             ],

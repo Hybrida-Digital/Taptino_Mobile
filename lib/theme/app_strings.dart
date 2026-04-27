@@ -14,4 +14,29 @@ class AppStrings {
   static const String signUp = 'Sign Up';
   static const String noAccount = 'Non hai un account? ';
   static const String signUpCta = 'Iscriviti!';
+  static const String continua = 'Continua';
+
+  // Signup Form
+  static const String signupNome = 'Nome';
+  static const String signupCognome = 'Cognome';
+  static const String signupRuolo = 'Ruolo';
+  static const String signupCodiceTaptino = 'Codice TapTino';
+  static const String signupCodiceHint = '10A00t202w5';
+  static const String signupEmail = 'Email';
+  static const String signupEmailHint = 'esempio@esempio.com';
+  static const String signupTcText = 'Per continuare, devi accettare ';
+  static const String signupTcLink = 'Terms of Use and Privacy Policy.';
+
+  // Dati Bambino
+  static const String bambinoNome = 'Nome';
+  static const String bambinoCognome = 'Cognome';
+  static const String bambinoEta = 'Età';
+  static const String bambinoEsperto = 'Esperto/a di riferimento';
+  static const String bambinodiagnosi = 'Diagnosi';
+
+  // Imposta Password
+  static const String signIn = 'Sign in';
+  static const String impostaPasswordTitle = 'Imposta una Password';
+  static const String passwordFieldLabel = 'Password';
+  static const String confermaPasswordLabel = 'Conferma Password';
 }
