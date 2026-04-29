@@ -4,6 +4,7 @@ import '../../widgets/auth_button.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_strings.dart';
 import 'signup_screen.dart';
+import '../main_screen.dart';
 
 class LoginFormScreen extends StatefulWidget {
   const LoginFormScreen({super.key});
@@ -177,7 +178,21 @@ class _LoginFormScreenState extends State<LoginFormScreen> {
               ),
               const Spacer(),
               Center(
-                child: AuthButton(type: AuthButtonType.login, onPressed: () {}),
+                child: AuthButton(
+                  type: AuthButtonType.login,
+                  onPressed: () {
+                    Navigator.of(context).pushAndRemoveUntil(
+                      MaterialPageRoute(
+                        builder: (_) => MainScreen(
+                          nomeUser: _emailController.text.isNotEmpty
+                              ? _emailController.text
+                              : 'Utente',
+                        ),
+                      ),
+                      (route) => false,
+                    );
+                  },
+                ),
               ),
               const SizedBox(height: 40),
             ],

@@ -11,4 +11,11 @@ class AppColors {
   static const Color signupInputFill = Color(0xFFE7E8F1);
   static const Color white = Color(0xFFFFFFFF);
   static const Color darkGray = Color(0xFF070707);
+  static const Color connesso = Color(0xFF4CAF50);
+  static const Color statusText = Color(0xFF909094);
+  static const Color weekPast = Color(0xFFE4DFF7);
+  static const Color weekCurrent = Color(0xFFFF8B18);
+  static const Color weekFuture = Color(0xFFD9D9D9);
+  static const Color tabBar = Color(0xFF9097C0);
+  static const Color tabSelected = Color(0xFF7D3080);
 }

@@ -39,4 +39,17 @@ class AppStrings {
   static const String impostaPasswordTitle = 'Imposta una Password';
   static const String passwordFieldLabel = 'Password';
   static const String confermaPasswordLabel = 'Conferma Password';
+
+  // Home
+  static const String ciao = 'Ciao, ';
+  static const String deviceName = 'TapTino di ';
+  static const String connesso = 'Connesso';
+  static const String batteria = '87%';
+
+  // Tab Bar
+  static const String tabHome = 'Home';
+  static const String tabCalendar = 'Calendar';
+  static const String tabActivities = 'Activities';
+  static const String tabChat = 'Chat';
+  static const String tabUser = 'User';
 }
