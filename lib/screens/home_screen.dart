@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_strings.dart';
+import '../widgets/activity_of_the_day_card.dart';
 import '../widgets/device_card.dart';
 import '../widgets/week_days_card.dart';
 
@@ -12,11 +13,10 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final bottomPadding = MediaQuery.of(context).padding.bottom + 80;
     return SafeArea(
       bottom: false,
-      child: SingleChildScrollView(
-        padding: EdgeInsets.fromLTRB(24, 24, 24, bottomPadding),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(24, 24, 24, 0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -62,6 +62,15 @@ class HomeScreen extends StatelessWidget {
             DeviceCard(nomeUser: nomeUser),
             const SizedBox(height: 16),
             const WeekDaysCard(),
+            const SizedBox(height: 32),
+            Expanded(
+              child: Padding(
+                padding: EdgeInsets.only(
+                  bottom: MediaQuery.of(context).padding.bottom + 32,
+                ),
+                child: const ActivityOfTheDayCard(),
+              ),
+            ),
           ],
         ),
       ),

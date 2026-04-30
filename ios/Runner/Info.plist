@@ -68,5 +68,11 @@
 		</array>
 		<key>UIStatusBarHidden</key>
 		<false/>
-	</dict>
+                <key>NSCalendarsUsageDescription</key>
+                <string>Taptino usa il calendario per mostrare e gestire le sessioni di attività.</string>
+                <key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+                <string>Taptino aggiunge sessioni di attività al tuo calendario.</string>
+                <key>NSRemindersUsageDescription</key>
+                <string>Taptino usa i promemoria per le sessioni di attività.</string>
+        </dict>
 </plist>

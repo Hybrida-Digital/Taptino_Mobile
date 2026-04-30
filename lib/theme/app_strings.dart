@@ -52,4 +52,10 @@ class AppStrings {
   static const String tabActivities = 'Activities';
   static const String tabChat = 'Chat';
   static const String tabUser = 'User';
+
+  // Activity of the Day
+  static const String pianoDel = 'PIANO DEL GIORNO';
+  static const String activityDuration = '20 min';
+  static const String ritrova = 'Ritrova la calma e la concentrazione';
+  static const String iniziaSessione = 'Inizia sessione';
 }
